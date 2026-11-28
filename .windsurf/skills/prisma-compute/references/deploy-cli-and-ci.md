@@ -125,7 +125,7 @@ Run without a build, this deploys whatever stale output is on disk, and without 
 ```bash
 npm run build
 npx prisma dev module.ts            # verify locally, then Ctrl-C
-npx prisma auth whoami --json
+npx prisma auth.ts whoami --json
 npx prisma deploy module.ts --stage feat-search --json --report deploy-report.json
 npx prisma project link my-app
 npx prisma service list --branch feat-search --json

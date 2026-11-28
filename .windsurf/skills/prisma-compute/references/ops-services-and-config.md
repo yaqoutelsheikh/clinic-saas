@@ -118,10 +118,10 @@ npx prisma branch list --json
 ## Workspaces
 
 ```bash
-npx prisma auth whoami --json
-npx prisma auth workspace list --json
-npx prisma auth workspace use <workspace-id>
-npx prisma auth workspace logout <workspace-id>
+npx prisma auth.ts whoami --json
+npx prisma auth.ts workspace list --json
+npx prisma auth.ts workspace use <workspace-id>
+npx prisma auth.ts workspace logout <workspace-id>
 ```
 
 `auth login` adds a session per workspace; `workspace use` switches. While `PRISMA_SERVICE_TOKEN` is set it overrides every stored session. `auth logout` ends all sessions.

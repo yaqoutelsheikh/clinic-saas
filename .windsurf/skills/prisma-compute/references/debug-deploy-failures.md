@@ -14,7 +14,7 @@ Most failures carry a structured code and a `nextActions` list that names the fi
 
 ```bash
 npx prisma --version
-npx prisma auth whoami --json
+npx prisma auth.ts whoami --json
 npx prisma project show --json
 ls module.ts prisma.config.ts
 node --version
